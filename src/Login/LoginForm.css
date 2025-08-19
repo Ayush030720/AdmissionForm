@@ -1,0 +1,72 @@
+.login-card {
+  max-width: 420px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* Wrapper for each row (label + input) */
+.login-card .form-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+/* Labels fixed width */
+.login-card .form-label {
+  font-weight: 500;
+  color: #444;
+  min-width: 120px;
+  margin-right: 10px;
+  text-align: right;
+}
+
+/* Inputs */
+.login-card .form-control {
+  flex: 1;
+  border-radius: 8px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Captcha box */
+.captcha-box {
+  background: #f2f2f2;
+  padding: 8px 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* ================================
+   Login Button
+================================ */
+.login-card .btn-primary {
+  background: #0652c5;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease-in-out;
+  width: 100%;              /* full width for consistency */
+  color: #fff;
+  letter-spacing: 0.5px;
+}
+
+.login-card .btn-primary:hover {
+  background: #05318d;       /* darker blue on hover */
+}
+
+.login-card .btn-primary:focus {
+  outline: none;
+  box-shadow: 0 0 0 0.15rem rgba(6, 82, 197, 0.4);
+}
+
+.login-card .btn-primary:active {
+  background: #042c77;       /* pressed state */
+  transform: scale(0.98);    /* small press effect */
+}

@@ -1,0 +1,105 @@
+/* ================================
+   Global Styles
+================================ */
+/* This will not be needed if your App.jsx already sets this. */
+/* If it is a global style you want to apply, put it in your main CSS file (e.g., App.css) */
+body {
+    background: linear-gradient(135deg, #d4418e, #0652c5);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+
+/* ================================
+   Card Container
+================================ */
+.card-container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ================================
+   Form Inputs & Labels
+================================ */
+.form-label {
+    font-weight: 500;
+    color: #444;
+}
+
+.form-control,
+.form-select {
+    border-radius: 8px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    transition: all 0.2s ease-in-out;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #0652c5;
+    box-shadow: 0 0 0 0.15rem rgba(6, 82, 197, 0.25);
+}
+
+/* ================================
+   React-Select Customization
+================================ */
+/* Target the react-select control for styling */
+.form-control-select .css-13cym7-control {
+    border-radius: 8px !important;
+    border: 1px solid #ddd !important;
+    box-shadow: none !important;
+    transition: all 0.2s ease-in-out;
+}
+
+.form-control-select .css-13cym7-control:hover {
+    border-color: #0652c5 !important;
+}
+
+.form-control-select.is-invalid .css-13cym7-control {
+    border-color: #dc3545 !important;
+}
+
+/* ================================
+   Buttons
+================================ */
+.btn-primary {
+    background: #0652c5;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background 0.3s, transform 0.1s;
+    width: 100%;
+    color: #fff;
+    letter-spacing: 0.5px;
+}
+
+.btn-primary:hover {
+    background: #05318d;
+}
+
+.btn-primary:active {
+    background: #042c77;
+    transform: scale(0.99); /* subtle press effect */
+}
+
+/* ================================
+   Error Messages
+================================ */
+.invalid-feedback {
+    font-size: 0.85rem;
+    color: #d9534f;
+}
+
+/* Additional styling to make the form look more cohesive */
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #333;
+}

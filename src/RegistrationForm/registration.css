@@ -1,0 +1,90 @@
+/* ================================
+   Global Styles
+================================ */
+body {
+  background: linear-gradient(135deg, #d4418e, #0652c5);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+}
+/* ================================
+   Card Container
+================================ */
+.registration-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+  width: 800px; /* Use a fixed width */
+  margin: 0 auto; /* Center the block element */
+}
+
+/* ================================
+   Title
+================================ */
+.registration-card h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* ================================
+   Form Layout
+================================ */
+.registration-card .form-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px; /* space between rows */
+}
+
+.registration-card .form-label {
+  font-weight: 500;
+  color: #444;
+  min-width: 120px; /* ensures alignment */
+  margin-right: 10px; /* gap between label & input */
+  text-align: right;
+}
+
+.registration-card .form-control {
+  flex: 1;
+  border-radius: 8px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  transition: all 0.2s ease-in-out;
+  margin: 10px 0; /* consistent vertical spacing */
+}
+
+.registration-card .form-control:focus {
+  border-color: #0652c5;
+  box-shadow: 0 0 0 0.15rem rgba(6, 82, 197, 0.25);
+}
+
+/* ================================
+   Button
+================================ */
+.registration-card .btn-primary {
+  background: #0652c5;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background 0.3s;
+  width: 100%;
+}
+
+.registration-card .btn-primary:hover {
+  background: #05318d;
+}
+
+/* ================================
+   Error Messages
+================================ */
+.registration-card .invalid-feedback {
+  font-size: 0.85rem;
+  color: #d9534f;
+  margin-left: 130px; /* aligns under input */
+}
